@@ -1,0 +1,232 @@
+:root{
+  --nwu-purple:#512888;
+  --nwu-blue:#003366;
+  --nwu-gold:#f2a900;
+}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f4f4f4;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+  background:linear-gradient(90deg,var(--nwu-purple),var(--nwu-blue));
+  padding:15px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  animation:slideDown 0.6s ease;
+}
+
+.logo-section{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo{
+  width:60px;
+  animation:pulse 2s infinite;
+}
+
+.logo-section h1{
+  color:white;
+  font-size:22px;
+}
+
+/* ===== NAVIGATION ===== */
+
+.nav-btn{
+  color:white;
+  text-decoration:none;
+  margin-left:10px;
+  padding:10px 15px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.nav-btn:hover{
+  background:var(--nwu-gold);
+  color:black;
+  transform:scale(1.05);
+}
+
+/* ===== CARDS ===== */
+
+.card{
+  background:white;
+  margin:30px auto;
+  padding:30px;
+  width:85%;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+  animation:fadeIn 0.8s ease;
+}
+
+.hero{
+  text-align:center;
+}
+
+.hero h2{
+  color:var(--nwu-purple);
+}
+
+/* ===== BUTTONS ===== */
+
+.btn{
+  background:var(--nwu-gold);
+  border:none;
+  padding:12px 20px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.08);
+  background:#d18f00;
+  box-shadow:0 0 12px rgba(242,169,0,0.5);
+}
+
+/* ===== INPUT ===== */
+
+.input{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+/* ===== FAQ ===== */
+
+.accordion{
+  width:100%;
+  padding:15px;
+  margin-top:10px;
+  border:none;
+  background:var(--nwu-purple);
+  color:white;
+  cursor:pointer;
+  text-align:left;
+  border-radius:8px;
+}
+
+.panel{
+  display:none;
+  padding:15px;
+  background:#eee;
+  border-radius:8px;
+  margin-top:5px;
+}
+
+/* ===== CHECKLIST ===== */
+
+.check-item{
+  margin-top:15px;
+}
+
+.progress-container{
+  width:100%;
+  height:25px;
+  background:#ddd;
+  border-radius:20px;
+  margin-top:20px;
+}
+
+#progressBar{
+  height:100%;
+  width:0%;
+  background:var(--nwu-gold);
+  border-radius:20px;
+  transition:0.4s;
+}
+
+/* ===== ANIMATIONS ===== */
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes slideDown{
+  from{
+    opacity:0;
+    transform:translateY(-20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes pulse{
+  0%{
+    transform:scale(1);
+  }
+
+  50%{
+    transform:scale(1.08);
+  }
+
+  100%{
+    transform:scale(1);
+  }
+}.hero-banner{
+  height: 400px;
+  background:
+    linear-gradient(rgba(81,40,136,0.75), rgba(0,51,102,0.75)),
+    url('images/NWU-Stacked-Logo-Purple-Digital.png');
+
+  background-size: cover;
+  background-position: center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  color:white;
+
+  animation:fadeIn 1s ease;
+}
+
+.hero-overlay{
+  width:80%;
+}
+
+.hero-overlay h2{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero-overlay p{
+  font-size:20px;
+  margin-bottom:25px;
+}
+
+/* ===== PAGE BANNERS ===== */
+
+.page-banner{
+  background:linear-gradient(90deg,var(--nwu-purple),var(--nwu-blue));
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+
+  animation:fadeIn 0.8s ease;
+}
+
+.page-banner h2{
+  margin:0;
+  font-size:36px;
